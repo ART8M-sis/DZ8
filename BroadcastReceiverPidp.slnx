@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BroadcastReceiverPidp/BroadcastReceiverPidp.csproj" />
+  <Project Path="BroadcastSenderPidp/BroadcastSenderPidp.csproj" />
+  <Project Path="MulticastReceiverPidp/MulticastReceiverPidp.csproj" />
+  <Project Path="MulticastSenderPidp/MulticastSenderPidp.csproj" />
+</Solution>
